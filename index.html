@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en" class="plain">
+<head>
+<meta charset="utf-8">
+<title>Ian Dempsey, software engineer</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Ian Dempsey is a software engineer in Seattle working in software engineering, experience design and agentic systems, with ten years in energy and the grid. Degrees in computer science and philosophy.">
+<script>document.documentElement.classList.remove('plain')</script>
+<link rel="icon" href="favicon.ico">
+<link rel="preload" href="fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/newsreader-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/newsreader-display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="dusk" aria-hidden="true"></canvas>
+<canvas id="sky" aria-hidden="true"></canvas>
+<div id="labels" aria-hidden="true"></div>
+
+<header>
+  <button id="way" aria-expanded="false" aria-controls="map"><svg viewBox="0 0 52 38" width="52" height="38" aria-hidden="true"></svg><span>Find your way</span></button>
+  <a id="mail" href="mailto:i@ijd.io">i@ijd.io</a>
+</header>
+<nav id="map" aria-label="Sections">
+  <a href="#now">Zenith <i>the top</i></a>
+  <a href="#sight">Point of view <i>experience design</i></a>
+  <a href="#awe">For whom <br>you shine <i>philosophy</i></a>
+  <a href="#spectrum">Spectrum <i>skills</i></a>
+  <a href="#below">Below <br>the horizon <i>Linux</i></a>
+  <a href="#city">Light in <br>the balance <i>energy</i></a>
+  <a href="#light">Old light <i>career</i></a>
+  <a href="#reach">Within reach <i>contact</i></a>
+</nav>
+
+<main>
+
+<section id="now"><div class="pin">
+  <div class="copy">
+    <h1>Ian Dempsey</h1>
+    <p>Software engineering, <br>experience design, <br>agentic&nbsp;systems</p>
+    <button class="short" aria-haspopup="dialog">In brief</button>
+  </div>
+  <div id="when"><p>The real sky over Seattle, <br>looking straight&nbsp;up right&nbsp;now. <small>(Go on, give it a&nbsp;spin.)</small></p><input class="line" id="hour" type="range" min="-1080" max="1080" value="0" aria-label="Hour of the sky"><button id="again" hidden>Back to now</button></div>
+  <a id="next" href="#sight">Point of view</a>
+</div></section>
+
+<section id="sight"><div class="pin"><div class="copy">
+  <h2>Point of view <span>Experience design and front end</span></h2>
+  <p>One of Orion’s shoulders is a thousand light-years nearer than his belt. He’s only a hunter from where you&nbsp;stand.</p>
+  <p>Software is like that too. I work out where you’ll be standing, and line up the parts from&nbsp;there.</p>
+  <div class="rail"><input class="line" id="lineup" type="range" min="0" max="1000" value="1000" aria-label="Where you stand to look at Orion"><p aria-hidden="true"><span>From the side</span><span>From where you stand</span></p></div>
+</div></div></section>
+
+<section id="awe"><div class="pin"><div class="copy">
+  <h2 class="out">For whom you shine: philosophy</h2>
+  <blockquote>O great star!<br>What would your happiness&nbsp;be<br>had you not those<br>for whom you&nbsp;shine?</blockquote>
+  <p class="by">Zarathustra</p>
+  <p>I earned one degree in philosophy and one in computer science, to better understand minds and machines. As we’ve since come to realize, I’d been studying one subject all&nbsp;along.</p>
+</div></div></section>
+
+<section id="spectrum"><div class="pin"><div class="copy">
+  <div class="lead">
+    <h2>Spectrum <span>Skills</span></h2>
+    <p>Spread out a star’s light and it can’t keep a secret. Every element it’s made of leaves its own dark&nbsp;lines.</p>
+    <p>So here’s what I’m made of. The strongest lines run&nbsp;deepest.</p>
+    <div class="rail" id="glass"><input class="line" id="spread" type="range" min="0" max="1000" value="1000" aria-label="How far the light is spread out"><p aria-hidden="true"><span>One white light</span><span>Spread out</span></p></div>
+  </div>
+  <div id="made"><canvas id="band" aria-hidden="true"></canvas>
+  <dl>
+    <div><dt>Experience design</dt>
+      <dd>requirements</dd> <dd><strong>wireframes</strong></dd> <dd><strong>prototypes</strong></dd> <dd>field testing</dd> <dd>accessibility</dd> <dd>typography</dd> <dd>Figma</dd></div>
+    <div><dt>Front end and graphics</dt>
+      <dd><strong>TypeScript</strong></dd> <dd><strong>React</strong></dd> <dd>Next.js</dd> <dd>Angular</dd> <dd>CSS</dd> <dd>design systems</dd> <dd><strong>component libraries</strong></dd> <dd>Jest and Cypress</dd> <dd><strong>WebGL2</strong></dd> <dd>WebGPU</dd> <dd>GLSL and WGSL</dd> <dd>data visualization</dd></div>
+    <div><dt>Agentic systems</dt>
+      <dd><strong>orchestration across models</strong></dd> <dd><strong>adversarial review</strong></dd> <dd>MCP servers</dd> <dd>hooks</dd> <dd>scheduled runs</dd> <dd>Claude Code</dd> <dd>Codex</dd> <dd>OpenCode</dd> <dd>Cursor</dd> <dd>local models</dd></div>
+    <div><dt>Energy</dt>
+      <dd><strong>demand response</strong></dd> <dd><strong>grid interconnection</strong></dd> <dd>interval metering</dd> <dd>peak load</dd> <dd>emissions tracking</dd> <dd>natural gas and propane</dd></div>
+    <div><dt>Services and cloud</dt>
+      <dd><strong>Node.js</strong></dd> <dd>Python</dd> <dd>C#</dd> <dd>Java</dd> <dd>Rust</dd> <dd>PostgreSQL</dd> <dd>DynamoDB and MongoDB</dd> <dd><strong>AWS</strong></dd> <dd>Azure</dd> <dd>Docker and Kubernetes</dd> <dd>Terraform</dd></div>
+    <div><dt>Linux</dt>
+      <dd>kernel drivers</dd> <dd>displays</dd> <dd><strong>accelerometers</strong></dd> <dd>input</dd> <dd>power and sleep</dd> <dd>fans</dd> <dd>ACPI and firmware</dd> <dd>Arch</dd> <dd>SteamOS</dd></div>
+  </dl></div>
+</div></div></section>
+
+<section id="below"><div class="pin"><div class="copy">
+  <h2>Below the horizon <span>Linux</span></h2>
+  <p>Half the sky is always under your feet. Computers have a half like that: drivers and firmware, hard at work before the screen lights up. Most people never go down there. I&nbsp;go for&nbsp;fun.</p>
+  <p>I work on the accelerometers that tell a machine <span class="nb"><button id="level">which way is down</button>,</span> and on displays, touch, fans, sleep and power, in laptops, handhelds and <span class="nb">e-readers</span>. Mostly on Arch,&nbsp;naturally.</p>
+</div></div></section>
+
+<section id="city"><div class="pin"><div class="copy">
+  <h2>Light in the balance <span>Energy</span></h2>
+  <p>The grid has to match what we use, every second. On September 6, 2022, California was one step from rolling blackouts. It texted millions of phones, 2,000 megawatts fell away in fifteen minutes, and the lights stayed&nbsp;on.</p>
+  <p>My ten years in energy went into three&nbsp;things:</p>
+  <div class="trade">
+    <p><b>Demand response</b> easing off when it&nbsp;counts</p>
+    <p><b>Energy intelligence</b> seeing where it&nbsp;goes</p>
+    <p><b>Sustainability</b> counting carbon to cut&nbsp;it</p>
+  </div>
+  <div id="evening">
+    <svg viewBox="0 0 500 100" preserveAspectRatio="none" role="img" aria-label="California’s power on September 6, 2022, from three in the afternoon to eight in the evening. Use tops out at 51,426 megawatts just before five. A text goes out at 5:45, and in the fifteen minutes from 5:50 use falls by 2,069 megawatts. It stays below what the grid had expected for the rest of the evening."><path class="gave" d="M283.3 15.86L291.7 17.46L300.0 19.25L308.3 21.16L316.7 23.15L325.0 25.13L333.3 27.07L341.7 28.88L350.0 30.52L358.3 32.04L366.7 33.53L375.0 35.00L383.3 36.47L391.7 37.95L400.0 39.44L408.3 40.95L416.7 42.51L425.0 44.11L433.3 45.77L441.7 47.50L450.0 49.31L458.3 51.23L466.7 53.26L475.0 55.40L483.3 57.63L491.7 59.92L500.0 62.27L500.0 74.12L491.7 72.58L483.3 71.51L475.0 70.33L466.7 69.18L458.3 68.67L450.0 68.10L441.7 67.81L433.3 67.46L425.0 66.80L416.7 64.86L408.3 62.86L400.0 60.26L391.7 59.23L383.3 57.89L375.0 57.98L366.7 56.89L358.3 55.18L350.0 54.35L341.7 53.69L333.3 52.76L325.0 51.70L316.7 49.87L308.3 46.02L300.0 40.86L291.7 35.79L283.3 21.39Z"/><path class="due" d="M50.0 31.14L58.3 29.76L66.7 28.27L75.0 26.70L83.3 25.09L91.7 23.48L100.0 21.91L108.3 20.41L116.7 19.03L125.0 17.80L133.3 16.76L141.7 15.95L150.0 15.40L158.3 15.01L166.7 14.64L175.0 14.28L183.3 13.95L191.7 13.65L200.0 13.38L208.3 13.14L216.7 12.94L225.0 12.78L233.3 12.66L241.7 12.58L250.0 12.56L258.3 12.80L266.7 13.47L275.0 14.51L283.3 15.86L291.7 17.46L300.0 19.25L308.3 21.16L316.7 23.15L325.0 25.13L333.3 27.07L341.7 28.88L350.0 30.52L358.3 32.04L366.7 33.53L375.0 35.00L383.3 36.47L391.7 37.95L400.0 39.44L408.3 40.95L416.7 42.51L425.0 44.11L433.3 45.77L441.7 47.50L450.0 49.31L458.3 51.23L466.7 53.26L475.0 55.40L483.3 57.63L491.7 59.92L500.0 62.27"/><path class="used" d="M0.0 24.58L8.3 24.42L16.7 24.07L25.0 21.85L33.3 19.49L41.7 16.95L50.0 15.25L58.3 14.51L66.7 12.76L75.0 11.46L83.3 10.52L91.7 10.10L100.0 10.71L108.3 15.01L116.7 16.57L125.0 18.65L133.3 17.32L141.7 13.88L150.0 12.60L158.3 12.15L166.7 11.31L175.0 10.26L183.3 9.93L191.7 9.21L200.0 9.24L208.3 14.77L216.7 19.48L225.0 21.10L233.3 21.62L241.7 21.25L250.0 21.21L258.3 21.36L266.7 21.20L275.0 22.17L283.3 21.39L291.7 35.79L300.0 40.86L308.3 46.02L316.7 49.87L325.0 51.70L333.3 52.76L341.7 53.69L350.0 54.35L358.3 55.18L366.7 56.89L375.0 57.98L383.3 57.89L391.7 59.23L400.0 60.26L408.3 62.86L416.7 64.86L425.0 66.80L433.3 67.46L441.7 67.81L450.0 68.10L458.3 68.67L466.7 69.18L475.0 70.33L483.3 71.51L491.7 72.58L500.0 74.12"/></svg>
+    <p aria-hidden="true"><span class="due-name">What the grid expected</span><span class="used-name">What California used</span></p>
+    <p class="hours" aria-hidden="true"><span>3&nbsp;pm</span><span>5:45&nbsp;pm, the text goes out</span><span>8&nbsp;pm</span><span class="read"></span></p>
+  </div>
+  <div class="rail"><input class="line" id="answer" type="range" min="0" max="1000" value="1000" aria-label="How many people answer the text"><p aria-hidden="true"><span>Nobody answers</span><span>Everyone does</span></p></div>
+</div></div></section>
+
+<section id="light" class="steps"><div class="pin"><div class="copy">
+  <h2>Old light <span>Career</span></h2>
+  <p>Starlight is old news: the farther the star, the older the light. Here’s what I was up to when each of these set&nbsp;out.</p>
+  <ol>
+    <li><h3><button>Healthcare</button> <span>now</span></h3>
+      <p>The Moon holds the Earth’s tilt steady and never gets a thank-you. The best healthcare software is like that: it works, so nobody notices. I&nbsp;write&nbsp;it.</p></li>
+    <li><h3><button>Grid interconnection</button> <span>now</span></h3>
+      <p>Two hours of sunlight could run the whole world for a year. The catch is plugging it in. I&nbsp;work on the&nbsp;catch.</p></li>
+    <li><h3><button>Leading teams</button> <span data-ly="4.34">2022</span></h3>
+      <p>Alpha Centauri is three stars that hold each other together. At Enel&nbsp;X I&nbsp;ran teams like that: led them, interviewed for them, taught the seminars and coached the new&nbsp;developers.</p></li>
+    <li><h3><button>Component library</button> <span data-ly="8.6">2018</span></h3>
+      <p>Sirius outshines every other star in the night sky. At Enel&nbsp;X, more than 200 developers built their screens from one component library. I&nbsp;made&nbsp;it.</p></li>
+    <li><h3><button>Prototypes at speed</button> <span data-ly="10.48">2016</span></h3>
+      <p>Epsilon Eridani is young, and still ringed with the rubble planets are made of. Rubble was our specialty at EnerNOC: loose ideas in, launched apps out, fast. Old systems went in too, and came out as new&nbsp;services.</p></li>
+    <li><h3><button>Two degrees at once</button> <span data-ly="11.46">2015</span></h3>
+      <p>Procyon looks like one star and is really two, each swinging the other around. Mine, at RIT, were computer science, with evolving neural networks presented at GECCO, and philosophy, with a thesis on Deleuze and&nbsp;science.</p></li>
+  </ol>
+</div></div><i class="stop"></i><i class="stop"></i><i class="stop"></i><i class="stop"></i><i class="stop"></i><i class="stop"></i></section>
+
+<section id="reach"><div class="pin"><div class="copy">
+  <h2>Within reach <span>Contact</span></h2>
+  <p>This is the view back from Voyager&nbsp;1, the farthest thing we’ve ever sent. A message home takes it a day. Email is&nbsp;quicker.</p>
+  <p class="mail"><a href="mailto:i@ijd.io">i@ijd.io</a></p>
+  <p>If you have an interesting question, grand idea, or bold proposition, I’d love to hear about&nbsp;it.</p>
+  <p class="note">Every star here is real, and in its place this minute. The city lights were measured by a satellite, and the evening in California is the grid’s own record. Only the blackout never&nbsp;happened.</p>
+</div></div></section>
+
+</main>
+
+<dialog id="brief" aria-labelledby="who"><article>
+  <button id="shut">Back to the sky</button>
+  <h2 id="who" tabindex="-1" autofocus>Ian Dempsey</h2>
+  <p class="line1">Software engineer, Seattle. <a href="mailto:i@ijd.io">i@ijd.io</a>, <a href="https://github.com/ijdio" target="_blank" rel="noopener">github.com/ijdio</a></p>
+  <p class="gist">Software engineering, experience design and agentic systems, with ten years in energy and a philosophy&nbsp;degree.</p>
+  <dl>
+    <div><dt>Now</dt><dd><b>Healthcare and grid interconnection.</b> I write software for&nbsp;both.</dd></div>
+    <div><dt>2017 to 2024</dt><dd><b>Enel X, Seattle.</b> Web applications for energy customers worldwide, and the services behind them. I made and ran the component library that more than 200 developers built with. I led teams, ran interviews, taught seminars and coached new&nbsp;developers.</dd></div>
+    <div><dt>2014 to 2017</dt><dd><b>EnerNOC, Boston.</b> Front end and experience design for a suite of energy analytics tools, on the rapid app development team: prototypes, launches, and old systems turned into new&nbsp;services.</dd></div>
+    <div><dt>2015</dt><dd><b>RIT.</b> Two degrees, computer science and philosophy. I presented work on evolving neural networks at GECCO, and wrote a thesis called <i>Toward a Deleuzian Philosophy of&nbsp;Science</i>.</dd></div>
+    <div><dt>With agents</dt><dd>Several models take the same problem separately, then review each other’s work. I set the brief, and I make the&nbsp;call.</dd></div>
+    <div><dt>Strongest at</dt><dd>TypeScript, React, Node.js, AWS and WebGL2. Wireframes, prototypes and component libraries. Demand response and the grid. Linux, down to the&nbsp;drivers.</dd></div>
+  </dl>
+</article></dialog>
+<script src="js/gl.js"></script>
+<script src="js/astro.js"></script>
+<script async src="js/cities.js"></script>
+<script async src="js/relief.js"></script>
+<script src="js/sky-data.js"></script>
+<script src="js/years.js"></script>
+<script src="js/sunlight.js"></script>
+<script src="js/moon.js"></script>
+<script src="js/orion.js"></script>
+<script src="js/suns.js"></script>
+<script src="js/band.js"></script>
+<script src="js/evening.js"></script>
+<script src="js/orbit.js"></script>
+<script src="js/sky.js"></script>
+<script src="js/brief.js"></script>
+</body>
+</html>
