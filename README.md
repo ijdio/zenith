@@ -13,6 +13,11 @@ python3 -m http.server 8770
 
 Then open <http://localhost:8770>. `?still` freezes the clock and the easing, for screenshots: `?still&at=2026-12-22T05:20:00Z`.
 
+## Deploy
+
+Vercel project `zenith`, live at <https://zenith-eight-ruddy.vercel.app>. Every push to `main` deploys to production, and other
+branches get a preview. By hand, from a linked checkout: `vercel link --project zenith` once, then `vercel deploy --prod`.
+
 ## Where things are
 
 | Path | What |
